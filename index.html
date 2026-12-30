@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c1936">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Para mi amor · Una carta de fin de año</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='28' font-size='30' fill='%23fa9684'%3E%E2%99%A5%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}html{background:#171531;color:#fff8ea;font-family:Georgia,"Times New Roman",serif;color-scheme:dark}body,h1,h2,p,figure,blockquote{margin:0}body{--rose:#ffc1ac;--ink:#442d3f;--berry:#9a4051;--sans:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}button{color:inherit;background:none;border:none;cursor:pointer;font:inherit;padding:0;touch-action:manipulation}button:focus-visible{outline:3px solid #e48b7b;outline-offset:5px}button:active{scale:.975}svg{display:block} [hidden]{display:none!important}
+#cover{min-height:100vh;min-height:100svh;position:relative;isolation:isolate;overflow:hidden;text-align:center;display:flex;justify-content:center;transition:opacity .55s,transform .7s;transform-origin:50% 30%;background:#181634}
+.sky{position:absolute;inset:0;background-image:var(--mar);background-position:50% 100%;background-size:100% 100%;background-repeat:no-repeat;z-index:-2}
+#stars,#sparkles{position:absolute;inset:0;pointer-events:none;overflow:hidden}#stars{z-index:-1}#stars i{position:absolute;width:3px;height:3px;background:cornsilk;box-shadow:0 0 9px 1px #ffb679aa;border-radius:50%;animation:twinkle 3s ease-in-out infinite alternate}
+@keyframes twinkle{0%,20%{opacity:.1;scale:.5}100%{opacity:1;scale:1.2}}
+.invite{display:flex;align-items:center;flex-direction:column;margin-top:max(4.5svh,env(safe-area-inset-top));width:100%;padding-bottom:max(40svh,220px);text-shadow:0 2px 15px #2a172f66}
+.envelope{width:clamp(72px,12svh,114px);filter:drop-shadow(0 3px 12px #f88c6145);animation:float 5s ease-in-out infinite}
+@keyframes float{50%{translate:0 -5px;rotate:-2deg}}
+h1{font-size:clamp(3rem,min(14.5vw,10svh),6.6rem);letter-spacing:-.051em;font-weight:400;line-height:1.15;margin:1svh 0 0}
+h1 i{color:var(--rose);font-weight:400;letter-spacing:-.05em}
+.deco{width:clamp(130px,22svh,195px);margin:1.65svh auto 2.85svh}
+#label{display:flex;align-items:center;justify-content:center;gap:9px;font:500 .9rem var(--sans);letter-spacing:.05em}
+#label svg{width:15px;color:var(--rose)}
+#timer{display:flex;align-items:start;justify-content:center;margin:1.25svh auto 0;line-height:1}
+.unit{width:clamp(67px,20.3vw,116px);display:grid;justify-items:center;gap:1svh;position:relative}
+.unit:not(:last-child):after{content:":";position:absolute;top:.15em;left:100%;translate:-50% 0;font:400 clamp(1.5rem,min(7vw,4.5svh),2.5rem) Georgia,serif;color:var(--rose)}
+.unit b{font-size:clamp(2.25rem,min(11.6vw,7.3svh),4.25rem);font-weight:400;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.unit span{font:500 .76rem var(--sans);letter-spacing:.13em;text-transform:uppercase;color:#ffe2d4}
+.when{margin:3.25svh auto 0;font:400 .94rem/1.7 var(--sans);letter-spacing:.01em;color:#fff1ed;text-shadow:0 1px 6px #28132e}
+.when span{color:var(--rose);padding:0 6px}.when small{display:block;font-size:.81rem;opacity:.88}
+#open{padding:16px 33px;border-radius:40px;background:linear-gradient(125deg,#ffead5,#ffc0ac);box-shadow:0 6px 40px #ffb0884a;color:#481e3a;font:600 1.05rem var(--sans);transition:box-shadow .3s;display:inline-flex;align-items:center;gap:12px}
+#open:hover{box-shadow:0 0 45px #ffb09b88}.leaving{opacity:0;transform:scale(1.04)}
+#music,#back,#close{z-index:5;position:fixed;top:max(18px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right));width:45px;height:45px;display:grid;place-items:center;background:#1c1b36a6;border:1px solid #ffcaba80;backdrop-filter:blur(12px);color:#fff6e6;border-radius:50%}
+#back{right:auto;left:18px}#music svg,#back svg{width:21px}#music.playing{background:#ffdeca;color:#481e3a}
+#paper{background:#241d39;min-height:100svh;padding:56px 14px;position:relative;isolation:isolate}
+#paper:before{content:"";position:fixed;z-index:-1;inset:0;background:linear-gradient(#27112d33,#30162d33),var(--ancho) center bottom / cover}
+#progress{height:3px;background:#ffc6a3;position:fixed;inset:0 auto auto 0;z-index:7}
+.sheet{position:relative;max-width:710px;margin:auto;padding:clamp(2rem,7vw,5rem) clamp(1.3rem,7.5vw,4.9rem) 2.8rem;color:var(--ink);background-color:#fff8eb;background-image:radial-gradient(#c7856c20 .7px,transparent .8px);background-size:4px 5px;border-radius:4px;box-shadow:0 18px 50px #10092145,0 4px #e2c9ba,0 7px #f9e9d8;animation:appear .8s ease-out}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}}
+.sheet header small{font:500 .83rem var(--sans);letter-spacing:.04em;color:var(--berry)}
+h2,.last{font-size:clamp(2.5rem,9vw,4.2rem);line-height:1.13;font-weight:400;letter-spacing:-.05em;font-style:italic;margin:1.25rem 0 1.7rem;outline:none;color:var(--berry)}
+.sheet p{--step:1.78em;background:repeating-linear-gradient(transparent 0 calc(var(--step) - 1px),#83678421 calc(var(--step) - 1px) var(--step));font-size:clamp(1.15rem,2.5vw,1.32rem);line-height:var(--step);margin:0 auto 1.78em;overflow-wrap:anywhere}
+.sheet em,.signature span{color:var(--berry)}
+blockquote{font-style:italic;font-size:clamp(1.62rem,3.6vw,2rem);text-align:center;line-height:1.4;color:var(--berry);margin:2.1em auto 1.6em;text-wrap:balance;letter-spacing:-.03em}
+.memory{margin:3.3em auto;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px 0}
+.print{position:relative;width:min(86%,350px);padding:10px 10px 16px;background:#fffefa;transform:rotate(-3deg);box-shadow:0 9px 19px -6px #50293844,0 1px 2px #753f2a23;cursor:zoom-in;transition:transform .3s}
+.memory:nth-of-type(2) .print,.print:nth-child(even){transform:rotate(3deg)}.print:before{content:"";position:absolute;top:-11px;left:32%;width:36%;height:27px;background:#ecc7a4ae;transform:rotate(-4deg);z-index:1}
+.print:hover{transform:rotate(0)!important;z-index:1}
+.print span{display:block;margin:12px 0 0;font:italic 1.2rem Georgia,serif;color:#713746}
+.print img,.pic{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 41%}
+.pic{background-size:300% 100%;background-repeat:no-repeat}
+.memory:has(.print+.print) .print{width:50%}.memory:has(.print+.print) span{font-size:1rem}
+footer{text-align:center;margin-top:2.2em}.signature{text-align:right;font-size:1.7rem;font-style:italic}
+.last{margin:3.2rem auto 0;font-size:clamp(2rem,7vw,3.4rem)}.year{margin:.6em auto 1em;color:#804359;font-size:1.65rem;letter-spacing:.23em}
+#reread{padding:13px 26px;font:500 .94rem var(--sans);color:var(--berry);border:1px solid #ba7987;border-radius:40px}
+#viewer{border:none;padding:0;background:none;color:white;overflow:visible;max-width:92vw}#viewer::backdrop{background:#0e0b1af5}
+#viewer .pic{width:min(90vw,75svh)}#viewer img{display:block;max-width:90vw;max-height:78svh}#viewer p{text-align:center;font-size:1.3rem;font-style:italic;margin:14px 0}
+#close{font:300 28px var(--sans)}#sparkles{position:fixed;z-index:10}#sparkles i{position:absolute;color:#ffab9a;font-style:normal;animation:burst 2.3s ease-out forwards}
+@keyframes burst{from{transform:translate(0,0) scale(0);opacity:1}to{transform:translate(var(--x),var(--y)) rotate(135deg);opacity:0}}
+@media(max-aspect-ratio:4/7){.sky{background-size:auto 94%;background-image:linear-gradient(#181634,transparent 10%),var(--mar)}.invite{margin-top:8svh}}
+@media(min-aspect-ratio:4/7) and (max-aspect-ratio:1/1){.sky{background-size:100% 100%}.invite{margin-top:5svh}}
+@media(min-aspect-ratio:1/1){.sky{background-image:var(--ancho);background-size:100% 100%}.invite{margin-top:3.8svh}.deco{margin:1.25svh auto 1.9svh}.when{margin-top:2.6svh}}
+@media(min-aspect-ratio:2/1){.sky{background-size:100% 115%}.invite{margin-top:2svh}.when{margin-top:1.5svh}}
+@media(max-width:460px){.unit span{font-size:.75rem;letter-spacing:.055em}.when{font-size:.88rem}.unit{width:22vw}.unit:not(:last-child):after{top:.17em}}
+@media(max-height:630px){.invite{margin-top:18px;padding-bottom:215px}.envelope{width:63px}.deco{margin:8px 0 10px}.when{margin-top:14px}.sky{background-size:100% 100%}}
+@media(max-width:600px){#paper{padding:59px 9px 24px}#paper:before{background-image:var(--mar)}#back,#music{top:9px;width:41px;height:41px}.sheet p{margin-bottom:1.4em}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}#sparkles{display:none}}
+.memory:last-of-type img{aspect-ratio:3/4}.memory:nth-of-type(2) .print:last-child{width:68%}.memory:nth-of-type(2) .print:last-child img{aspect-ratio:1.45;object-position:center 47%}.memory:nth-of-type(1) img{object-position:55% 45%}.memory .print:nth-child(2){transform:rotate(3deg)}.memory .print:first-child{transform:rotate(-3deg)}
+</style>
+</head>
+<body>
+<main id="cover">
+<div class="sky"></div><div aria-hidden="true" id="stars"></div>
+<section class="invite">
+<svg class="envelope" aria-hidden="true" viewBox="0 0 116 82" fill="none">
+<g stroke="#ffdbbc" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7">
+<g transform="rotate(-7 58 44)"><rect x="26" y="24" width="64" height="42" rx="4" fill="#37223e"/>
+<path d="M28 64 51 44M88 64 66 44M27 26 55 47Q58 49 61 47L89 26" />
+<path d="M58 54C55 52 44 45 50 39Q54 36 58 41Q63 35 67 40C71 45 62 52 58 54" stroke="#ffaf99" fill="#ffa58c"/>
+</g>
+<path d="M14 31 7 26M15 43 4 44M17 54 11 58M99 21 105 14M102 31 112 28M103 42 110 45M53 11 52 3M44 14 39 8M62 11 66 5"/>
+</g></svg>
+<h1>Para <i>mi amor</i></h1>
+<svg class="deco" viewBox="0 0 186 15" fill="#ffbeac" aria-hidden="true"><path d="M0 8Q38 6.5 77 8Q35 9 0 8M109 8Q146 6.5 186 8Q150 9 109 8M93 14Q81 5 88 2Q91 1 93 5Q97-1 100 4Q102 7 93 14"/></svg>
+<div id="waiting">
+<div id="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4.5" y="10" width="15" height="12" rx="2.5"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v4"/></svg>Tu carta se abre en</div>
+<div id="timer" role="timer" aria-live="off">
+<div class="unit"><b>00</b><span>Días</span></div>
+<div class="unit"><b>00</b><span>Horas</span></div>
+<div class="unit"><b>00</b><span>Minutos</span></div>
+<div class="unit"><b>00</b><span>Segundos</span></div>
+</div>
+</div>
+<div aria-live="polite"><button id="open" hidden>Abrir mi carta <span aria-hidden="true">♡</span></button></div>
+<div class="when">31 de diciembre de 2026<span>·</span>11:30 p. m.<small>Hora de Colombia</small></div>
+</section>
+</main>
+<button id="music" hidden aria-label="Reproducir música"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17V5L21 3V15M9 9l12-2"/><ellipse cx="6" cy="17.5" rx="3" ry="2.5"/><ellipse cx="18" cy="15.5" rx="3" ry="2.5"/></svg></button>
+<button id="back" hidden aria-label="Volver al sobre"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" fill="none"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></button>
+<article hidden id="paper"></article><div id="progress"></div>
+<dialog id="viewer"><button id="close" aria-label="Cerrar foto">×</button><div id="full"></div><p></p></dialog>
+<div id="sparkles" aria-hidden="true"></div>
+<script>
+const {preview,embedded,backgrounds,sound}={"preview":false,"embedded":null,"backgrounds":null,"sound":null};
+const $=id=>document.getElementById(id), q=(sel)=>document.querySelector(sel);
+const deadline=Date.parse("2026-12-31T23:30:00-05:00");
+const digits=document.querySelectorAll('.unit b'),waiting=$('waiting'),trigger=$('open'),cover=$('cover'),paper=$('paper'),viewer=$('viewer'),music=$('music');
+const inline=!!embedded;
+const unlockCode=inline?'':location.hash.slice(1);
+const sensitive=async()=>{
+  if(inline)return embedded;
+  if(!/^[\w-]{43}$/.test(unlockCode))throw Error('link');
+  const buffer=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),x=>x.charCodeAt(0));
+  const key=await crypto.subtle.importKey('raw',buffer(unlockCode),'AES-GCM',false,['decrypt']);
+  const encrypted=buffer((await Promise.all(['sobre.txt','recuerdo.txt','final.txt'].map(load))).join(''));
+  let bytes;
+  try{bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:encrypted.slice(0,12)},key,encrypted.slice(12))}catch{throw Error('link')}
+  return JSON.parse(new TextDecoder().decode(bytes));
+};
+async function load(url){const response=await fetch(url);if(!response.ok)throw Error('network');return (await response.text()).trim()}
+let now=()=>Date.now(), synced=inline,loading=false,opened=false,payload,checking=false;
+async function clock(){
+ if(inline||checking||opened)return;
+ checking=true;
+ try{const r=await fetch('./index.html?reloj='+Date.now(),{method:'HEAD',cache:'no-store'});
+ const t=Date.parse(r.headers.get('Date')||''),start=performance.now();
+ if(r.ok&&Number.isFinite(t)){now=()=>t+performance.now()-start;synced=true}}
+ catch{}finally{checking=false;tick()}
+}
+function tick(){
+ if(opened||loading)return;
+ const t=preview?0:Math.max(0,Math.ceil((deadline-now())/1000));
+ const ready=!t&&synced;
+ waiting.hidden=ready;trigger.hidden=!ready;
+ [Math.floor(t/86400),Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60].forEach((v,i)=>{
+ const s=String(v).padStart(2,'0');if(digits[i].textContent!==s)digits[i].textContent=s});
+ if(!ready&&!t&&!synced){$('label').textContent='Conéctate para confirmar la hora';if(!checking&&!retry){retry=setTimeout(()=>{retry=null;clock()},4000)}}
+ if(ready&&unlockCode.length!==43&&!inline){trigger.hidden=true;waiting.hidden=false;$('timer').hidden=true;$('label').textContent='Usa el enlace completo que te envié ♡'}
+}
+let retry=null;
+const scene=matchMedia('(min-aspect-ratio:1/1)');
+async function art(){
+ const name=scene.matches?'ancho':'mar';
+ const url='url("data:image/webp;base64,'+(inline?backgrounds[name]:await load(name+'.txt'))+'")';
+ document.body.style.setProperty('--'+name,url);
+}
+scene.addEventListener('change',art);art().catch(()=>{});
+for(let i=0;i<40;i++){
+ const star=document.createElement('i');star.style.cssText='top:'+Math.random()*56+'%;left:'+Math.random()*100+'%;animation-delay:-'+Math.random()*5+'s';$('stars').append(star)
+}
+let player,muted=false;
+function setAudio(source){
+ if(!source)return;player=new Audio(source);player.loop=true;player.volume=.38;music.hidden=false;
+ const status=()=>{music.classList.toggle('playing',!player.paused);music.setAttribute('aria-label',player.paused?'Reproducir música':'Pausar música');music.title=music.getAttribute('aria-label')};
+ player.onpause=player.onplay=status;
+ music.onclick=()=>{if(player.paused){muted=false;player.play().catch(()=>{})}else{muted=true;player.pause()}};
+}
+if(sound)setAudio(sound);
+function burst(x,y){
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ for(let n=0;n<36;n++){
+  const el=document.createElement('i'),a=Math.random()*6.283,d=55+Math.random()*185;
+  el.textContent=n%4?'✦':'♥';
+  el.style.cssText='top:'+y+'px;left:'+x+'px;--x:'+Math.cos(a)*d+'px;--y:'+(Math.sin(a)*d-45)+'px;font-size:'+(10+Math.random()*15)+'px;color:'+['#ff9d8c','#dca068','#e47794'][n%3];
+  $('sparkles').append(el);setTimeout(()=>el.remove(),2500)
+ }
+}
+let finalObserver;
+function render(data){
+ paper.innerHTML=data.letter;
+ const memories=paper.querySelectorAll('.memory');
+ data.album.forEach(([src,caption,group])=>{
+ const btn=document.createElement('button'),img=new Image(),title=document.createElement('span');
+ btn.className='print';btn.type='button';btn.setAttribute('aria-label','Ampliar foto · '+caption);img.src=src;img.alt=caption;title.textContent=caption;
+ btn.append(img,title);
+ btn.onclick=()=>{$('full').replaceChildren(img.cloneNode());q('#viewer p').textContent=caption;viewer.showModal()};
+ memories[group].append(btn)
+ });
+ $('reread').onclick=()=>{window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});q('h2').focus({preventScroll:true})};
+ finalObserver=new IntersectionObserver(([e])=>{if(e.isIntersecting){burst(innerWidth/2,e.boundingClientRect.top);finalObserver.disconnect()}},{threshold:.6});
+}
+viewer.onclick=e=>{if(e.target===viewer||e.target===$('close'))viewer.close()};
+trigger.onclick=async()=>{
+ if(loading||(!preview&&(!synced||now()<deadline)))return;
+ loading=true;trigger.disabled=true;trigger.textContent='Abriendo…';
+ if(player&&!muted)player.play().catch(()=>{});
+ try{
+  if(!payload){payload=await sensitive();render(payload)}
+  cover.classList.add('leaving');
+  setTimeout(()=>{
+   opened=true;cover.hidden=true;paper.hidden=false;$('back').hidden=false;window.scrollTo(0,0);
+   q('h2').focus({preventScroll:true});finalObserver.observe(q('.last'));progress();
+   trigger.disabled=false;trigger.textContent='Abrir mi carta ♡';loading=false;
+  },matchMedia('(prefers-reduced-motion:reduce)').matches?0:520);
+ }catch(e){loading=false;trigger.disabled=false;trigger.textContent=e.message==='link'?'Abre el enlace completo ♡':'Reintentar';if(player)player.pause()}
+};
+$('back').onclick=()=>{paper.hidden=true;opened=false;cover.hidden=false;cover.classList.remove('leaving');$('back').hidden=true;finalObserver.disconnect();if(player)player.pause();window.scrollTo(0,0);tick();progress();trigger.focus({preventScroll:true})};
+function progress(){$('progress').style.width=(opened?Math.max(0,Math.min(1,scrollY/(document.documentElement.scrollHeight-innerHeight)))*100:0)+'%'}
+addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);
+addEventListener('online',clock);addEventListener('pageshow',clock);document.addEventListener('visibilitychange',()=>{if(!document.hidden){clock();tick()}});
+tick();clock();setInterval(tick,250);if(!inline)setInterval(clock,60000);
+
+</script>
+</body></html>
